@@ -1,7 +1,7 @@
 
-airflow/logs/
 logs/
 dags/__pycache__/
+data/
 
 
 .venv/
