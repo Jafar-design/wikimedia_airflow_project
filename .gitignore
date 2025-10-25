@@ -3,6 +3,7 @@ logs/
 dags/__pycache__/
 data/
 
+/Users/jafarakinfenwa/Documents/cde_airflow_assignment/data/
 
 .venv/
 venv/
