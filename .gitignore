@@ -3,4 +3,4 @@ logs/
 */__pycache__/
 .env
 dags/include/__pycache__/
-
+.git/
