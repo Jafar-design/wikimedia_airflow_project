@@ -1102,3 +1102,5 @@
 {"timestamp":"2025-10-25T17:56:43.366587Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/include/wiki_etl.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
 {"timestamp":"2025-10-25T17:57:13.870002Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/include/wiki_etl.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
 {"timestamp":"2025-10-25T17:57:44.427560Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/include/wiki_etl.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-25T17:58:14.859430Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/include/wiki_etl.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-25T17:58:45.376081Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/include/wiki_etl.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}

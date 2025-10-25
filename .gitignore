@@ -1,4 +1,6 @@
-data/*
-logs/*
+data/
+logs/
 */__pycache__/
 .env
+dags/include/__pycache__/
+
